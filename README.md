@@ -3,6 +3,7 @@
 [![Platform](https://img.shields.io/badge/Platform-macOS%2014%2B%20(Apple%20Silicon)%20%7C%20Web-1f6feb)](./downloads/ZiLongMD-macOS-arm64.zip)
 [![Version](https://img.shields.io/badge/macOS%20App-v1.0.0-38b2ac)](./downloads/ZiLongMD-macOS-arm64.zip)
 [![Offline](https://img.shields.io/badge/Mode-100%25%20%E6%9C%AC%E5%9C%B0%E7%A6%BB%E7%BA%BF-2ea44f)](#%E6%A0%B8%E5%BF%83%E7%89%B9%E6%80%A7)
+[![License](https://img.shields.io/badge/License-PolyForm--Noncommercial--1.0.0-orange)](./LICENSE)
 
 **ZiLongMD（紫龙 MD 编辑器）** 是一款克制、纯粹、100% 本地离线的轻量级 Markdown 与纯文本编辑器，同时提供 **单文件 Web 版** 与 **macOS 原生桌面客户端**。
 
@@ -114,6 +115,8 @@ zilongmd/
 ├── downloads/
 │   └── ZiLongMD-macOS-arm64.zip     # macOS 原生客户端安装包（v1.0.0，Apple Silicon，macOS 14.0+）
 ├── .gitignore
+├── LICENSE                          # PolyForm Noncommercial License 1.0.0 许可协议
+├── NOTICE                           # 版权归属、署名与非商用声明
 └── README.md                        # 项目说明文档
 ```
 
@@ -129,3 +132,13 @@ zilongmd/
 4. 等待部署完成后即可访问：
    - 工作台入口：`https://chao94w.github.io/zilongmd/`
    - 纯净编辑器：`https://chao94w.github.io/zilongmd/editor.html`
+
+---
+
+## 版权与许可协议
+
+- **版权归属**：`Copyright © 2026 紫龙 (chao94w)` · 原始仓库：[https://github.com/chao94w/zilongmd](https://github.com/chao94w/zilongmd)
+- **许可协议**：本项目采用 [**PolyForm Noncommercial License 1.0.0**](./LICENSE) 开源许可协议，详细版权与署名要求请参阅 [`LICENSE`](./LICENSE) 与 [`NOTICE`](./NOTICE)。
+- **允许**：个人学习、日常使用、非商业性质的二次开发与分享（须保留原作者署名及本仓库出处链接，且完整保留 [`LICENSE`](./LICENSE) 与 [`NOTICE`](./NOTICE) 文件）。
+- **禁止**：未经书面授权，不得将本项目或基于本项目的二次开发成果用于任何商业盈利目的（包括但不限于商业售卖、付费托管服务、嵌入收费产品等）。
+- **商业授权**：如需商业使用或定制合作，请通过 [GitHub Issues](https://github.com/chao94w/zilongmd/issues) 或联系作者获取书面授权。
