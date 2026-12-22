@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050510" />
+    <meta
+      name="description"
+      content="ZiLongMD：紫龙自研的 macOS 原生轻量 Markdown 与纯文本编辑器，支持富文本所见即所得、⌘/ 切换源码、SQL/HTML 格式优化与自定义快捷键，支持在线体验与客户端下载。"
+    />
+    <title>ZiLongMD｜紫龙产品实验室</title>
+    <link rel="icon" href="../../favicon.svg?v=1" type="image/svg+xml" />
+    <link rel="icon" href="../../favicon-32x32.png?v=1" sizes="32x32" type="image/png" />
+    <link rel="icon" href="../../favicon.ico?v=1" sizes="any" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=1" sizes="180x180" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="./zilongmd.css" />
+  </head>
+  <body class="zilongmd-page">
+    <header class="tool-header">
+      <a class="brand" href="../../#home" aria-label="返回紫龙个人门户">
+        <span class="brand-en">ZILONG</span>
+        <span class="brand-slash">/</span>
+        <span class="brand-cn">紫龙</span>
+      </a>
+      <div class="tool-header-meta">
+        <span>PRODUCT 004</span>
+        <a href="../../#products">返回产品宇宙 <b>↗</b></a>
+      </div>
+    </header>
+
+    <main class="tool-main">
+      <section class="tool-intro">
+        <div class="intro-head">
+          <div>
+            <p class="tool-kicker">MACOS &amp; WEB EDITOR / 004</p>
+            <h1>ZiLongMD</h1>
+            <p class="intro-desc">
+              一款克制、纯粹的 macOS 原生 Markdown 与纯文本编辑器。双击即进入所见即所得富文本排版，按
+              <code>⌘ /</code> 秒切源码，内置 SQL / HTML / JSON / Markdown 格式优化与自定义快捷键。
+            </p>
+            <div class="feature-pills" aria-label="核心亮点">
+              <span>macOS 原生 2.9 MB</span>
+              <span>100% 本地离线</span>
+              <span>富文本 ↔ 纯文本</span>
+              <span>SQL / HTML 格式优化</span>
+              <span>可视化快捷键设置</span>
+            </div>
+          </div>
+
+          <div class="download-card">
+            <div class="download-meta">
+              <span class="badge-live"><i></i> MACOS APP · V1.0.0</span>
+              <small>Apple Silicon · macOS 14.0+ · 约 2.2 MB (.zip)</small>
+            </div>
+            <a
+              class="download-btn"
+              href="./downloads/ZiLongMD-macOS-arm64.zip"
+              download="ZiLongMD-macOS-arm64.zip"
+            >
+              <span>下载 macOS 客户端</span>
+              <b>↓</b>
+            </a>
+            <p class="download-note">
+              解压后拖入「应用程序」即可使用；当前文档支持完全离线的浏览器端在线体验 ↓
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="editor-showcase" id="editor-showcase" aria-label="ZiLongMD 在线体验工作台">
+        <div class="showcase-toolbar">
+          <div class="toolbar-left">
+            <span class="dot-live" aria-hidden="true"></span>
+            <strong id="current-doc-label">欢迎体验 ZiLongMD.md</strong>
+            <span class="toolbar-divider"></span>
+            <div class="sample-tabs" role="group" aria-label="切换示例文档">
+              <button type="button" class="sample-btn active" data-sample="markdown">Markdown 报告示例</button>
+              <button type="button" class="sample-btn" data-sample="sql">SQL 美化示例</button>
+              <button type="button" class="sample-btn" data-sample="html">HTML 美化示例</button>
+            </div>
+          </div>
+
+          <div class="toolbar-right">
+            <input
+              id="local-file-input"
+              type="file"
+              accept=".md,.markdown,.mdown,.mkd,.sql,.html,.htm,.json,.xml,.css,.js,.ts,.yaml,.yml,.txt"
+              hidden
+            />
+            <button type="button" class="action-btn" id="btn-open-local">打开本地文件</button>
+            <button type="button" class="action-btn" id="btn-export-local">导出当前文件</button>
+            <button type="button" class="action-btn accent" id="btn-toggle-fullscreen">全屏体验</button>
+          </div>
+        </div>
+
+        <div class="iframe-stage">
+          <iframe
+            id="zilong-editor-frame"
+            src="./editor.html"
+            title="ZiLongMD 在线编辑器"
+            loading="eager"
+          ></iframe>
+        </div>
+      </section>
+
+      <section class="spec-grid" aria-label="设计特性说明">
+        <article class="spec-card">
+          <span>01 / DUAL MODE</span>
+          <h3>所见即所得 &amp; 无损切换</h3>
+          <p>
+            打开 Markdown 默认进入富文本模式，隐藏繁杂标记符号并支持表格可视化增删行列；按下
+            <code>⌘ /</code>（网页端可点底部切换按钮）无缝切换源码视图，仅浏览不修改时绝不破坏原文格式。
+          </p>
+        </article>
+        <article class="spec-card">
+          <span>02 / FORMATTER</span>
+          <h3>纯文本 &amp; 代码块格式优化</h3>
+          <p>
+            除了文档排版，日常随手贴入 SQL、HTML、JSON、CSS、JS 代码时，按 <code>⌘ ⇧ F</code>
+            或点击右下角「格式优化」即可一键美化缩进，还支持在纯文本模式下仅格式化选中的局部代码段。
+          </p>
+        </article>
+        <article class="spec-card">
+          <span>03 / NATIVE MACOS</span>
+          <h3>原生外壳 &amp; 首次打开提示</h3>
+          <p>
+            基于 Swift AppKit + WKWebView 构建，整包不到 3 MB，支持标签页、拖拽打开、粘贴图片自动存至
+            <code>./assets/</code>。若首次运行遇系统安全提示，可在「系统设置 → 隐私与安全性」点击仍要打开。
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <script src="./zilongmd.js"></script>
+  </body>
+</html>
